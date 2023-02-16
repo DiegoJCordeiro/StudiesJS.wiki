@@ -1,4 +1,4 @@
-[Voltar para a página inicial](../../Readme.md)
+[Voltar para a página inicial](Home)
 
 <img src="https://github.com/DiegoJCordeiro/StudiesJS/blob/main/docs/images/author.png" width=250>
 
